@@ -148,12 +148,14 @@ npm install
 npm run dev
 ```
 
-- Frontend: http://localhost:5173  
+- Frontend: http://localhost:5173 (or the next free port Vite prints, e.g. `5174`)  
 - Backend health: http://localhost:5000/api/health  
+
+> If port `5173` is already used by another app, Vite will use `5174`. Local CORS already allows typical Vite localhost ports.
 
 ### 6. First-time use
 
-1. Open http://localhost:5173  
+1. Open the frontend URL Vite printed  
 2. Register a new account  
 3. Create tasks, filter/sort, and try **AI: Write description** / **AI: Break into steps**
 
